@@ -1,0 +1,5 @@
+{
+  "splunkd_8443": "<replace-with-your-splunkd_8443-cookie>",
+  "session_id_8443": "<replace-with-your-session_id_8443-cookie>",
+  "splunkweb_csrf_token_8443": "<replace-with-your-splunkweb_csrf_token_8443-cookie>"
+}

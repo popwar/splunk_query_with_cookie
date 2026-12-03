@@ -1,0 +1,17 @@
+# Sensitive session cookies
+cookies.json
+cookies.txt
+*.cookies
+.env
+
+# Exported log outputs
+*.log
+*.jsonl
+*.csv
+output/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
